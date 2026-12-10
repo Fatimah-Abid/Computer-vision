@@ -1,0 +1,17 @@
+
+ultralytics
+opencv-python
+numpy
+pillow
+matplotlib
+pandas
+scikit-learn
+albumentations
+fastapi
+uvicorn[standard]
+streamlit
+pyyaml
+pytest
+httpx
+onnx
+onnxruntime
